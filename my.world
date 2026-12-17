@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моє портфоліо</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(180deg, #f7e6ea 0%, #edd3d9 100%);
+      color: #4a232c;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      padding: 36px 16px 60px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .main-title {
+      text-align: center;
+      font-size: 2.3rem;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: #7c2d3f;
+      padding-bottom: 16px;
+      margin-bottom: 34px;
+      border-bottom: 2px solid #cf8a9a;
+    }
+
+    .slide-section {
+      background-color: #fff5f7;
+      border: 1.5px solid #deb0ba;
+      border-radius: 22px;
+      padding: 32px;
+      margin-bottom: 34px;
+      box-shadow: 0 12px 30px rgba(124, 45, 63, 0.1);
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.85rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #7c2d3f;
+      margin-bottom: 26px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid #e5bcc5;
+    }
+
+    .top-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hobby-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .text-card {
+      background-color: #fae9ed;
+      border: 1.5px solid #d69ca8;
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .text-card h2 {
+      color: #8c3448;
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .about-info {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e0b4bf;
+    }
+
+    .about-info p {
+      font-size: 1.03rem;
+      color: #4f2831;
+      margin-bottom: 6px;
+    }
+
+    .about-info strong {
+      color: #7c2d3f;
+    }
+
+    .text-card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .text-card ul li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 10px;
+      font-size: 1.03rem;
+      color: #4f2831;
+    }
+
+    .text-card ul li::before {
+      content: "•";
+      color: #c45870;
+      font-size: 1.45rem;
+      position: absolute;
+      left: 3px;
+      top: -4px;
+    }
+
+    .hobby-item {
+      margin-bottom: 20px;
+    }
+
+    .hobby-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .hobby-item h3 {
+      color: #8c3448;
+      font-size: 1.13rem;
+      margin-bottom: 8px;
+    }
+
+    .photo-box {
+      border: 3px solid #fff;
+      outline: 1.5px solid #d498a5;
+      border-radius: 18px;
+      overflow: hidden;
+      background-color: #edd3d9;
+      box-shadow: 0 10px 24px rgba(124, 45, 63, 0.16);
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .hobby-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .photo-card {
+      border: 2.5px solid #fff;
+      outline: 1.5px solid #d498a5;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: #fae9ed;
+      box-shadow: 0 8px 20px rgba(124, 45, 63, 0.14);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-caption {
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #7c2d3f;
+      padding: 9px 6px;
+      background-color: #f4dce2;
+      border-top: 1px solid #dfb4be;
+    }
+
+    footer {
+      text-align: center;
+      color: #965c69;
+      font-size: 0.9rem;
+      margin-top: 18px;
+    }
+
+    @media (max-width: 768px) {
+      .top-grid,
+      .hobby-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .main-title {
+        font-size: 1.8rem;
+      }
+
+      .photo-box img {
+        height: 360px;
+      }
+
+      .hobby-photos {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .photo-card img {
+        height: 170px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="main-title">Портфоліо</h1>
+
+    <section class="slide-section">
+      <div class="top-grid">
+        <div class="text-card">
+          <div class="about-info">
+            <h2>Про мене</h2>
+            <p><strong>Ім’я:</strong> Савінова Поліна</p>
+            <p><strong>Дата народження:</strong> 11.10.2010</p>
+            <p><strong>Навчання:</strong> Ніжинський міський ліцей Ніжинської міської ради при НДУ ім. М. Гоголя</p>
+          </div>
+
+          <h2>Моє життєве кредо</h2>
+          <ul>
+            <li>Створювати красу навколо себе власними руками.</li>
+            <li>Цінувати затишок, теплі моменти та щирі емоції.</li>
+          </ul>
+        </div>
+
+        <div class="photo-box">
+          <img src="me.jpg" alt="Моє фото">
+        </div>
+      </div>
+    </section>
+
+    <section class="slide-section">
+      <h2 class="section-title">Хобі</h2>
+
+      <div class="hobby-grid">
+        <div class="text-card">
+          <div class="hobby-item">
+            <h3>Кондитерське мистецтво та випічка</h3>
+            <ul>
+              <li>Дуже люблю готувати, а особливо — створювати різноманітні солодощі та десерти.</li>
+              <li>Найбільше задоволення приносить процес прикрашання та поєднання смаків, як-от ніжні чізкейки зі свіжими ягодами.</li>
+            </ul>
+          </div>
+
+          <div class="hobby-item">
+            <h3>Квіти із синельної проволоки</h3>
+            <ul>
+              <li>Захоплююся рукоділлям — створюю об’ємні та ніжні квіти з пухнастої (синельної) проволоки.</li>
+              <li>Такі букети ніколи не в’януть, а кожна пелюстка зроблена вручну з душею.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hobby-photos">
+          <div class="photo-card">
+            <img src="cake.jpg" alt="Полуничний чізкейк">
+            <div class="photo-caption">Мої десерти</div>
+          </div>
+
+          <div class="photo-card">
+            <img src="flowers.jpg" alt="Квіти із синельної проволоки">
+            <div class="photo-caption">Квіти з проволоки</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 • Савінова Поліна
+    </footer>
+  </div>
+
+</body>
+</html>
